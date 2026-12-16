@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797409575136,
+  "lastUpdate": 1797409808725,
   "repoUrl": "https://github.com/CyclopsMC/IntegratedDynamics",
   "entries": {
     "Integrated Dynamics Network Benchmark": [
@@ -14302,6 +14302,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "CLIENT BLOCK ENTITIES: displaypanels_size_12",
             "value": 0.668,
+            "unit": "frame time (ms)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rubensworks@users.noreply.github.com",
+            "name": "Ruben Taelman",
+            "username": "rubensworks"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "3551d7579d24e4095dea82b83ee27c64c3aa3341",
+          "message": "Allow cable ray trace handlers to transform rays into block space (#1808)\n\nThe parent ray tracer passed to ICableRayTraceHandler only accepts a\ntranslated block position, so handlers for sub-levels (such as Sable's)\ncannot account for rotation. On a rotated sub-level, breaking a cable\npart with a pickaxe then does nothing, or breaks a different part than\nthe one being looked at.\n\nHandlers can now implement transformToBlockSpace, which is applied to\nthe start and end of the entity's ray before it is clipped against the\nblock's shape.\n\nRelated to #1805",
+          "timestamp": "2026-12-16T09:18:22+01:00",
+          "tree_id": "fc40084966e7ca3bb490351bd213580b73468a46",
+          "url": "https://github.com/CyclopsMC/IntegratedDynamics/commit/3551d7579d24e4095dea82b83ee27c64c3aa3341"
+        },
+        "date": 1797409808182,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "CLIENT FRAME: control_size_16",
+            "value": 13.142,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT BLOCK ENTITIES: control_size_16",
+            "value": 0.1,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT FRAME: cables_size_16",
+            "value": 30.989,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT BLOCK ENTITIES: cables_size_16",
+            "value": 1.181,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT FRAME: displaypanels_size_12",
+            "value": 23.065,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT BLOCK ENTITIES: displaypanels_size_12",
+            "value": 0.6,
             "unit": "frame time (ms)"
           }
         ]
