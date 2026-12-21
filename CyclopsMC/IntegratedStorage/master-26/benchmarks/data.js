@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797849509286,
+  "lastUpdate": 1797849794745,
   "repoUrl": "https://github.com/CyclopsMC/IntegratedStorage",
   "entries": {
     "Integrated Storage Benchmark": [
@@ -548,6 +548,280 @@ window.BENCHMARK_DATA = {
             "name": "SERVER LOAD: network_poll_size_100",
             "value": 0.12,
             "unit": "tick time (ms)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rubensworks@gmail.com",
+            "name": "Ruben Taelman",
+            "username": "rubensworks"
+          },
+          "committer": {
+            "email": "rubensworks@gmail.com",
+            "name": "Ruben Taelman",
+            "username": "rubensworks"
+          },
+          "distinct": true,
+          "id": "ade6d6dc8a147ec0dca7d76392a0c7c7e429dd5f",
+          "message": "Merge remote-tracking branch 'origin/master-26-lts' into master-26",
+          "timestamp": "2026-12-21T11:39:48+01:00",
+          "tree_id": "b8243ec7c17d956841875a134c03a591ca2e70f2",
+          "url": "https://github.com/CyclopsMC/IntegratedStorage/commit/ade6d6dc8a147ec0dca7d76392a0c7c7e429dd5f"
+        },
+        "date": 1797849794351,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "OPERATION: fluidhandler_transfer_fluid_size_1000",
+            "value": 0.001,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: fluidhandler_transfer_fluid_size_10",
+            "value": 0.001031,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "FILE SIZE: store_file_item_size_1000",
+            "value": 6575,
+            "unit": "bytes"
+          },
+          {
+            "name": "SERVER LOAD: hoppers_batteries_size_100",
+            "value": 0.66,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "OPERATION: itemhandler_transfer_item_size_1000",
+            "value": 0.001579,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_extract_fluid_size_1000",
+            "value": 0.00051,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: fluidhandler_transfer_fluid_size_100000",
+            "value": 0.00125,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: slotlessitemhandler_transfer_item_size_1000",
+            "value": 0.002125,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_insert_item_size_10",
+            "value": 0.000641,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "NETWORK LOAD: network_push_size_100",
+            "value": 0.0385,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: network_push_size_100",
+            "value": 0.15,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "OPERATION: store_extract_item_size_10",
+            "value": 0.0007,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_load_item_size_10",
+            "value": 0.026299,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: hoppers_chests_size_100",
+            "value": 0.18,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "OPERATION: storage_transfer_item_size_100000",
+            "value": 0.001845,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_extract_fluid_size_10",
+            "value": 0.000507,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_insert_item_size_100000",
+            "value": 0.001111,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: slotlessitemhandler_transfer_item_size_10",
+            "value": 0.002031,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_load_item_size_100000",
+            "value": 499.009281,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_save_item_size_10",
+            "value": 0.021692,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: storage_transfer_item_size_10",
+            "value": 0.001331,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_extract_partial_item_size_1000",
+            "value": 0.000447,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_save_item_size_100000",
+            "value": 296.171623,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: storage_transfer_item_size_1000",
+            "value": 0.001397,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: itemhandler_transfer_item_size_100000",
+            "value": 0.001976,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: slotlessitemhandler_transfer_item_size_100000",
+            "value": 0.002527,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "NETWORK LOAD: network_push_size_100000",
+            "value": 0.1209,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: network_push_size_100000",
+            "value": 0.12,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "NETWORK LOAD: network_poll_size_10000",
+            "value": 1.4571,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: network_poll_size_10000",
+            "value": 0.05,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "OPERATION: store_extract_partial_item_size_10",
+            "value": 0.000423,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_insert_item_size_1000",
+            "value": 0.000699,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "FILE SIZE: store_file_item_size_100000",
+            "value": 670462,
+            "unit": "bytes"
+          },
+          {
+            "name": "NETWORK LOAD: network_push_size_10000",
+            "value": 0.0886,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: network_push_size_10000",
+            "value": 0.09,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "OPERATION: store_save_item_size_1000",
+            "value": 2.195182,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_load_item_size_1000",
+            "value": 2.478149,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_extract_item_size_1000",
+            "value": 0.000706,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "NETWORK LOAD: network_poll_size_100000",
+            "value": 17.9331,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: network_poll_size_100000",
+            "value": 0.47,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "OPERATION: store_extract_item_size_100000",
+            "value": 0.001159,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "FILE SIZE: store_file_item_size_10",
+            "value": 257,
+            "unit": "bytes"
+          },
+          {
+            "name": "OPERATION: store_insert_fluid_size_10",
+            "value": 0.000512,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_insert_fluid_size_1000",
+            "value": 0.000515,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: itemhandler_transfer_item_size_10",
+            "value": 0.001485,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_extract_fluid_size_100000",
+            "value": 0.000746,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "OPERATION: store_insert_fluid_size_100000",
+            "value": 0.000723,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "NETWORK LOAD: network_poll_size_100",
+            "value": 0.0483,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: network_poll_size_100",
+            "value": 0.23,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "OPERATION: store_extract_partial_item_size_100000",
+            "value": 0.000489,
+            "unit": "operation time (ms)"
           }
         ]
       }
