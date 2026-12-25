@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798139899789,
+  "lastUpdate": 1798226887119,
   "repoUrl": "https://github.com/CyclopsMC/IntegratedCrafting",
   "entries": {
     "Integrated Crafting Network Benchmark": [
@@ -1336,6 +1336,150 @@ window.BENCHMARK_DATA = {
             "name": "SERVER LOAD: interfaces_crafting_idle_recipes_size_9",
             "value": 0.21,
             "unit": "tick time (ms)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rubensworks@users.noreply.github.com",
+            "name": "Ruben Taelman",
+            "username": "rubensworks"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0a960a84358b6fb9a2dac3b2fd448fa5f2ef03fa",
+          "message": "Merge pull request #290 from CyclopsMC/claude/upmerge-26-179822074421654",
+          "timestamp": "2026-12-25T20:25:16+01:00",
+          "tree_id": "f3725f374e849d7401c376910bb9df56a3180a8e",
+          "url": "https://github.com/CyclopsMC/IntegratedCrafting/commit/0a960a84358b6fb9a2dac3b2fd448fa5f2ef03fa"
+        },
+        "date": 1798226886514,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "NETWORK LOAD: interfaces_crafting_remove_size_9",
+            "value": 0.834957,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: interfaces_crafting_remove_size_9",
+            "value": 12.76386,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: interfaces_crafting_remove_size_9",
+            "value": 10478550,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: interfaces_crafting_append_size_9",
+            "value": 0.052584,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: interfaces_crafting_append_size_9",
+            "value": 0.379696,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: interfaces_crafting_append_size_9",
+            "value": 113782,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: craft_recipe_index_size_9",
+            "value": 4.517095,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: craft_recipe_index_size_9",
+            "value": 4.590441,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: craft_recipe_index_size_9",
+            "value": 2817756,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: craft_satisfied_idle_size_9",
+            "value": 0.445766,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: craft_satisfied_idle_size_9",
+            "value": 0.524495,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: craft_satisfied_idle_size_9",
+            "value": 132769,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: interfaces_crafting_idle_size_9",
+            "value": 0.363878,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: interfaces_crafting_idle_size_9",
+            "value": 0.432814,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: interfaces_crafting_idle_size_9",
+            "value": 126773,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: craft_simple_size_9",
+            "value": 5.225674,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: craft_simple_size_9",
+            "value": 5.292182,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: craft_simple_size_9",
+            "value": 2830798,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: interfaces_crafting_idle_recipes_size_9",
+            "value": 0.212445,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: interfaces_crafting_idle_recipes_size_9",
+            "value": 0.253066,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: interfaces_crafting_idle_recipes_size_9",
+            "value": 126900,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: craft_nested_size_9",
+            "value": 2.519372,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: craft_nested_size_9",
+            "value": 2.563686,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: craft_nested_size_9",
+            "value": 4055144,
+            "unit": "allocation per tick (bytes)"
           }
         ]
       }
