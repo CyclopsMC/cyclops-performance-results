@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798187379251,
+  "lastUpdate": 1798187615651,
   "repoUrl": "https://github.com/CyclopsMC/IntegratedDynamics",
   "entries": {
     "Integrated Dynamics Network Benchmark": [
@@ -18166,6 +18166,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "CLIENT BLOCK ENTITIES: displaypanels_size_12",
             "value": 0.401,
+            "unit": "frame time (ms)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rubensworks@users.noreply.github.com",
+            "name": "Ruben Taelman",
+            "username": "rubensworks"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "3a1bb11e7bd4419f5df78a2cd1a92c1785b08cb0",
+          "message": "Fix positions staying disabled after their filter rejected an extraction (#1843)\n\nWhen the filter of a position rejected an extraction of any ingredient,\nIngredientChannelAdapter skipped to the next position without enabling\nit again, so the network ignored that position on that thread from then\non.",
+          "timestamp": "2026-12-25T09:26:06+01:00",
+          "tree_id": "d0d5f9fba35b361d19fc3bc0c85ee9d1a900a2b2",
+          "url": "https://github.com/CyclopsMC/IntegratedDynamics/commit/3a1bb11e7bd4419f5df78a2cd1a92c1785b08cb0"
+        },
+        "date": 1798187615276,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "CLIENT FRAME: control_size_16",
+            "value": 17.249,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT BLOCK ENTITIES: control_size_16",
+            "value": 0.164,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT FRAME: cables_size_16",
+            "value": 37.444,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT BLOCK ENTITIES: cables_size_16",
+            "value": 1.577,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT FRAME: displaypanels_size_12",
+            "value": 28.855,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT BLOCK ENTITIES: displaypanels_size_12",
+            "value": 0.699,
             "unit": "frame time (ms)"
           }
         ]
