@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798186003532,
+  "lastUpdate": 1798226826071,
   "repoUrl": "https://github.com/CyclopsMC/IntegratedTunnels",
   "entries": {
     "Integrated Tunnels Network Benchmark": [
@@ -2298,6 +2298,285 @@ window.BENCHMARK_DATA = {
             "name": "SERVER LOAD: interfaces_item_idle_size_9",
             "value": 0.09,
             "unit": "tick time (ms)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rubensworks@users.noreply.github.com",
+            "name": "Ruben Taelman",
+            "username": "rubensworks"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "15a68fd0831043b5c477082dc93e46371a8f7f71",
+          "message": "Merge pull request #422 from CyclopsMC/claude/upmerge-26-17982207437325",
+          "timestamp": "2026-12-25T20:24:35+01:00",
+          "tree_id": "910e89b9ee32d22dbbf285180d3a10a81fff24a5",
+          "url": "https://github.com/CyclopsMC/IntegratedTunnels/commit/15a68fd0831043b5c477082dc93e46371a8f7f71"
+        },
+        "date": 1798226825462,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "NETWORK LOAD: items_filtering_interfaces_size_9",
+            "value": 7.448072,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: items_filtering_interfaces_size_9",
+            "value": 7.582671,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: items_filtering_interfaces_size_9",
+            "value": 5046308,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: energy_transfer_size_9",
+            "value": 3.858015,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: energy_transfer_size_9",
+            "value": 4.078158,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: energy_transfer_size_9",
+            "value": 2611845,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: world_entityitem_churn_size_9",
+            "value": 0.745165,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: world_entityitem_churn_size_9",
+            "value": 0.842158,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: world_entityitem_churn_size_9",
+            "value": 254116,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: interfaces_item_append_size_9",
+            "value": 0.041587,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: interfaces_item_append_size_9",
+            "value": 0.220336,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: interfaces_item_append_size_9",
+            "value": 61087,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: world_block_churn_size_9",
+            "value": 3.315372,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: world_block_churn_size_9",
+            "value": 3.37453,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: world_block_churn_size_9",
+            "value": 3468561,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: player_simulator_bow_deep_size_9",
+            "value": 0.639343,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: player_simulator_bow_deep_size_9",
+            "value": 2.569316,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: player_simulator_bow_deep_size_9",
+            "value": 1598801,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: interfaces_item_idle_size_9",
+            "value": 0.001805,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: interfaces_item_idle_size_9",
+            "value": 0.050387,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: interfaces_item_idle_size_9",
+            "value": 8636,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: player_simulator_bow_size_9",
+            "value": 0.22927,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: player_simulator_bow_size_9",
+            "value": 1.681067,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: player_simulator_bow_size_9",
+            "value": 1407991,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: fluids_transfer_size_9",
+            "value": 8.591425,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: fluids_transfer_size_9",
+            "value": 8.772812,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: fluids_transfer_size_9",
+            "value": 5498948,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: player_simulator_size_9",
+            "value": 0.1317,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: player_simulator_size_9",
+            "value": 0.153501,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: player_simulator_size_9",
+            "value": 165215,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: interfaces_fluid_idle_size_9",
+            "value": 0.000986,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: interfaces_fluid_idle_size_9",
+            "value": 0.053862,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: interfaces_fluid_idle_size_9",
+            "value": 18514,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: items_index_query_size_9",
+            "value": 1.924419,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: items_index_query_size_9",
+            "value": 1.980104,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: items_index_query_size_9",
+            "value": 1488920,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: interfaces_item_remove_size_9",
+            "value": 0.402059,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: interfaces_item_remove_size_9",
+            "value": 4.026293,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: interfaces_item_remove_size_9",
+            "value": 2208575,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: interfaces_item_idle_deep_size_9",
+            "value": 0.000603,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: interfaces_item_idle_deep_size_9",
+            "value": 0.015551,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: interfaces_item_idle_deep_size_9",
+            "value": 6800,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: interfaces_energy_idle_size_9",
+            "value": 0.001658,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: interfaces_energy_idle_size_9",
+            "value": 0.510429,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: interfaces_energy_idle_size_9",
+            "value": 179426,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: items_transfer_size_9",
+            "value": 7.42754,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: items_transfer_size_9",
+            "value": 7.50656,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: items_transfer_size_9",
+            "value": 4953150,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: items_transfer_predicate_size_9",
+            "value": 3.896896,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: items_transfer_predicate_size_9",
+            "value": 3.949941,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: items_transfer_predicate_size_9",
+            "value": 4212338,
+            "unit": "allocation per tick (bytes)"
           }
         ]
       }
