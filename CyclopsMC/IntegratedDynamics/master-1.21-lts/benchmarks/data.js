@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798293099175,
+  "lastUpdate": 1798296405396,
   "repoUrl": "https://github.com/CyclopsMC/IntegratedDynamics",
   "entries": {
     "Integrated Dynamics Network Benchmark": [
@@ -18068,6 +18068,300 @@ window.BENCHMARK_DATA = {
           {
             "name": "SERVER ALLOCATION: empty_size_10",
             "value": 16013,
+            "unit": "allocation per tick (bytes)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rubensworks@users.noreply.github.com",
+            "name": "Ruben Taelman",
+            "username": "rubensworks"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e8903326d097d36e9f0c1ebe6950cc92909d0977",
+          "message": "Truncate fuzzing logs in auto-created issue body (#1856)",
+          "timestamp": "2026-12-26T15:38:19+01:00",
+          "tree_id": "201e345f026b2f59bd0bf20ad46658efc45f8e90",
+          "url": "https://github.com/CyclopsMC/IntegratedDynamics/commit/e8903326d097d36e9f0c1ebe6950cc92909d0977"
+        },
+        "date": 1798296404651,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "NETWORK LOAD: redstoneioclock_size_10",
+            "value": 0.550616,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: redstoneioclock_size_10",
+            "value": 0.737338,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: redstoneioclock_size_10",
+            "value": 438246,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: control_size_0",
+            "value": 0.001781,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: control_size_0",
+            "value": 0.207451,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: control_size_0",
+            "value": 15277,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: empty_appendparts_size_10",
+            "value": 0.155236,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: empty_appendparts_size_10",
+            "value": 3.242581,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: empty_appendparts_size_10",
+            "value": 951520,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: redstoneioclock_append_size_10",
+            "value": 1.083987,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: redstoneioclock_append_size_10",
+            "value": 10.075905,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: redstoneioclock_append_size_10",
+            "value": 6253611,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: empty_remove_size_10",
+            "value": 0.007116,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: empty_remove_size_10",
+            "value": 2.965619,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: empty_remove_size_10",
+            "value": 2301830,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: redstoneioclock_choice_size_10",
+            "value": 0.515371,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: redstoneioclock_choice_size_10",
+            "value": 0.683396,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: redstoneioclock_choice_size_10",
+            "value": 409746,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: empty_append_size_10",
+            "value": 0.006033,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: empty_append_size_10",
+            "value": 3.325448,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: empty_append_size_10",
+            "value": 2458310,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: redstoneioclock_appendparts_size_10",
+            "value": 0.780605,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: redstoneioclock_appendparts_size_10",
+            "value": 3.113348,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: redstoneioclock_appendparts_size_10",
+            "value": 1570260,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: empty_size_32",
+            "value": 0.000645,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: empty_size_32",
+            "value": 0.135114,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: empty_size_32",
+            "value": 15447,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: idle_size_10",
+            "value": 0.62878,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: idle_size_10",
+            "value": 0.838457,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: idle_size_10",
+            "value": 512525,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "INDEX LOAD: index_modification_size_5000",
+            "value": 0.000354,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_lookup_exact_mixed_size_5000",
+            "value": 0.000429,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_lookup_exact_size_5000",
+            "value": 0.000398,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_lookup_item_size_5000",
+            "value": 0.000734,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_modification_mixed_size_5000",
+            "value": 0.00023,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_lookup_exact_few_items_size_5000",
+            "value": 0.000533,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_lookup_item_single_item_size_5000",
+            "value": 0.435438,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_modification_plain_size_5000",
+            "value": 0.000187,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_lookup_item_mixed_size_5000",
+            "value": 0.000642,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_lookup_nonempty_first_size_5000",
+            "value": 0.000084,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_modification_single_item_size_5000",
+            "value": 0.000409,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_lookup_item_plain_size_5000",
+            "value": 0.000643,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_lookup_nonempty_all_size_5000",
+            "value": 0.009946,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_lookup_exact_single_item_size_5000",
+            "value": 0.000768,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_lookup_exact_plain_size_5000",
+            "value": 0.00047,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_modification_heavy_components_size_5000",
+            "value": 0.001338,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_lookup_exact_heavy_components_size_5000",
+            "value": 0.00092,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "INDEX LOAD: index_modification_few_items_size_5000",
+            "value": 0.000414,
+            "unit": "operation time (ms)"
+          },
+          {
+            "name": "NETWORK LOAD: redstoneioclock_remove_size_10",
+            "value": 0.978068,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: redstoneioclock_remove_size_10",
+            "value": 9.317258,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: redstoneioclock_remove_size_10",
+            "value": 5773762,
+            "unit": "allocation per tick (bytes)"
+          },
+          {
+            "name": "NETWORK LOAD: empty_size_10",
+            "value": 0.000752,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER LOAD: empty_size_10",
+            "value": 0.137721,
+            "unit": "tick time (ms)"
+          },
+          {
+            "name": "SERVER ALLOCATION: empty_size_10",
+            "value": 15899,
             "unit": "allocation per tick (bytes)"
           }
         ]
