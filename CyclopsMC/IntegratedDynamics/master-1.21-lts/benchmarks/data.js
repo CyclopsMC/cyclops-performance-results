@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798267325289,
+  "lastUpdate": 1798267544990,
   "repoUrl": "https://github.com/CyclopsMC/IntegratedDynamics",
   "entries": {
     "Integrated Dynamics Network Benchmark": [
@@ -19210,6 +19210,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "CLIENT BLOCK ENTITIES: displaypanels_size_12",
             "value": 0.6,
+            "unit": "frame time (ms)"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rubensworks@users.noreply.github.com",
+            "name": "Ruben Taelman",
+            "username": "rubensworks"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "4d2d4306631bc58236adfac76edb222cc19933cd",
+          "message": "Fix network elements still being included in old networks after reload (#1853)\n\nWhen a network was formed again while some of its positions were\nunloaded, or loaded but not revalidated yet, the new network took over\nthose positions without removing them from the old network.\nThis could lead to PartStateExceptions.\n\nCloses #1851",
+          "timestamp": "2026-12-26T07:35:33+01:00",
+          "tree_id": "a497edf4951e08ecfa4985305d7bb731130f01f8",
+          "url": "https://github.com/CyclopsMC/IntegratedDynamics/commit/4d2d4306631bc58236adfac76edb222cc19933cd"
+        },
+        "date": 1798267544102,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "CLIENT FRAME: control_size_16",
+            "value": 13.36,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT BLOCK ENTITIES: control_size_16",
+            "value": 0.085,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT FRAME: cables_size_16",
+            "value": 30.077,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT BLOCK ENTITIES: cables_size_16",
+            "value": 1.208,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT FRAME: displaypanels_size_12",
+            "value": 23.322,
+            "unit": "frame time (ms)"
+          },
+          {
+            "name": "CLIENT BLOCK ENTITIES: displaypanels_size_12",
+            "value": 0.556,
             "unit": "frame time (ms)"
           }
         ]
